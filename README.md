@@ -6,6 +6,10 @@ An unofficial static reference for the Dota 2 Midway of Madness event. It includ
 
 `Souvenirs.html` (actual lowercase path: `souvenirs.html`) adds 124 documented hero-exclusive entries across 31 heroes and 59 historical shared entries, including a separate local boss-clear checklist. Full shared-pool eligibility and rarity values are linked to the dated source profiles, not asserted as current. Bex & Bogg and Dawnbreaker data are partial; 183 is documented coverage, not an official achievement total. Specific December 10 reported changes are annotated. No new hosting dependencies.
 
+## Builds and run statistics
+
+`builds.html` contains all 31 suggested hero routes, dated OpenDota-derived statistics, early new-hero cohorts, historical team results, a selectable Antique shopping budget, and a 64-node Strange Exchange calculator. Each recommendation is editorial; Antique targets are checked against historical direct pools, not guaranteed current availability. Stats are static snapshots, not a live feed. Planner choices are stored locally.
+
 ## Host with GitHub Pages
 
 1. Create a new GitHub repository (for example, `midway-antique-guide`).
@@ -35,6 +39,7 @@ Then enable Pages as described above.
 .
 ├── index.html              # Guide, item catalogue, recipes and hero matrix
 ├── souvenirs.html          # Hero powers, search and boss-clear checklist
+├── builds.html             # Hero builds, stats, upgrade and shopping planners
 ├── assets/
 │   ├── css/styles.css       # Responsive dark theme and print styles
 │   └── js/app.js            # Search, filters, checklist and image fallback
