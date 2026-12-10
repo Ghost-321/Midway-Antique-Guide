@@ -2,6 +2,10 @@
 
 An unofficial static reference for the Dota 2 Midway of Madness event. It includes crafting routes, item descriptions and statistics, hero eligibility, a hero comparison matrix, and an achievement checklist. Updated 10 December 2026: 31 playable heroes, 31 craftable references, 38 crafting routes and 3 special references. The former 29-hero pool is explicitly historical (build 7010); 10 December recipes, effects, roster and achievement changes are community-datamined (7020–7022), not independently verified in-game. The collection target is 22; the 21 legacy items plus reported Apex candidate are a provisional estimate. Other new items can be tracked separately.
 
+## Souvenir guide
+
+`Souvenirs.html` (actual lowercase path: `souvenirs.html`) adds 124 documented hero-exclusive entries across 31 heroes and 59 historical shared entries, including a separate local boss-clear checklist. Full shared-pool eligibility and rarity values are linked to the dated source profiles, not asserted as current. Bex & Bogg and Dawnbreaker data are partial; 183 is documented coverage, not an official achievement total. Specific December 10 reported changes are annotated. No new hosting dependencies.
+
 ## Host with GitHub Pages
 
 1. Create a new GitHub repository (for example, `midway-antique-guide`).
@@ -30,6 +34,7 @@ Then enable Pages as described above.
 ```text
 .
 ├── index.html              # Guide, item catalogue, recipes and hero matrix
+├── souvenirs.html          # Hero powers, search and boss-clear checklist
 ├── assets/
 │   ├── css/styles.css       # Responsive dark theme and print styles
 │   └── js/app.js            # Search, filters, checklist and image fallback
