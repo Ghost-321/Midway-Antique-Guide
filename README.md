@@ -1,6 +1,6 @@
 # Midway of Madness: Antique Field Guide
 
-An unofficial static reference for the Dota 2 Midway of Madness event. It includes crafting routes, item descriptions and statistics, hero eligibility, a hero comparison matrix, and an achievement checklist. The guide is a December 2026 snapshot; future patches may change the roster, recipes or effects.
+An unofficial static reference for the Dota 2 Midway of Madness event. It includes crafting routes, item descriptions and statistics, hero eligibility, a hero comparison matrix, and an achievement checklist. Updated 10 December 2026: 31 playable heroes, 31 craftable references, 38 crafting routes and 3 special references. The former 29-hero pool is explicitly historical (build 7010); 10 December recipes, effects, roster and achievement changes are community-datamined (7020–7022), not independently verified in-game. The collection target is 22; the 21 legacy items plus reported Apex candidate are a provisional estimate. Other new items can be tracked separately.
 
 ## Host with GitHub Pages
 
